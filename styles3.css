@@ -1,0 +1,53 @@
+/*angel aqui tambien checaa la paleta*/
+body {
+  background: #f0f4f8; /* gris azulado claro */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #3a5f7d; /* azul grisáceo */
+  color: #f0f0f0; /* casi blanco */
+  padding: 18px;
+  text-align: center;
+}
+
+main {
+  padding: 18px;
+}
+
+section {
+  background: #ffffff; /* blanco para contraste */
+  border-radius: 8px;
+  margin-bottom: 12px;
+  padding: 12px;
+}
+
+h1, h2 {
+  margin: 6px 0;
+}
+
+h2 {
+  color: #56789a; /* azul grisáceo medio */
+}
+
+.proyecto {
+  background: #f8f9fb; /* gris muy claro */
+  border: 1px solid #7a90a8; /* azul grisáceo suave */
+  border-radius: 6px;
+  margin-bottom: 8px;
+  padding: 8px;
+}
+
+.tipo {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+footer {
+  background: #2e4a5f; /* azul grisáceo oscuro */
+  color: #e0e0e0; /* gris claro */
+  padding: 10px;
+  text-align: center;
+}

@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #e1e6f0; /* gris azulado claro */
+}
+
+header {
+  background-color: #3a5f7d; /* azul grisáceo */
+  color: #f0f0f0; /* casi blanco */
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+h2 {
+  color: #5a7ca0; /* azul grisáceo claro */
+}
+
+.carrera {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #6b7d8c; /* gris azulado */
+  border-radius: 5px;
+}
+
+.carrera h3 {
+  margin: 0 0 5px 0;
+  color: #345678; /* azul más oscuro */
+}
+
+footer {
+  text-align: center;
+  background-color: #2e4a5f; /* azul grisáceo oscuro */
+  color: #e0e0e0; /* gris claro */
+  padding: 10px;
+  margin-top: 20px;
+}
